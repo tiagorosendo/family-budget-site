@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; }
+body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 48px 20px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 8px; }
+a { color: light-dark(#0b5cad, #7db8ff); }
+.quiet { color: light-dark(#5c5c62, #a5a5ad); }
