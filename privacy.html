@@ -11,20 +11,21 @@
 <body>
 <img class="logo" src="logo.svg" width="88" height="88" alt="My Fin Control logo">
 <h1>Privacy policy</h1>
-<p class="quiet">My Fin Control, last changed December 27, 2026</p>
+<p class="quiet">My Fin Control, last changed December 29, 2026</p>
 <p>My Fin Control is a private app for one family. There is no advertising and no tracking, and no data is sold.</p>
 
 <h2>What the app uses</h2>
 <ul>
 <li><strong>Your Google account:</strong> name, email address and picture, to sign you in and show who added something.</li>
-<li><strong>What the family enters:</strong> budgets, accounts, transactions and events.</li>
+<li><strong>What people in your circle enter:</strong> budgets, accounts, transactions and events.</li>
 <li><strong>Google Calendar, only if you link it:</strong> the list of your calendars, and the events of the calendars you switch on.</li>
+<li><strong>Your bank, only if you connect it:</strong> the purchases, payments and transfers of the accounts you choose.</li>
 </ul>
 
 <h2>Google Calendar data</h2>
 <ul>
 <li>For each calendar you switch on, the app stores the calendar's name and colour, and each event's title, date, time, place and notes, with the technical details needed to keep it up to date.</li>
-<li>All members of your family in the app can see these events.</li>
+<li>Everyone in your circle, the people who share the app with you, can see these events.</li>
 <li>Guest lists are not stored. Events marked private in Google are left out.</li>
 <li>The app only reads your Google Calendar. It doesn't change it.</li>
 <li>Access to your Google account stays on your iPhone and is not stored on the family's server.</li>
@@ -32,24 +33,41 @@
 </ul>
 <p>The app's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
+<h2>Bank data</h2>
+<ul>
+<li>Bank connections go through <strong>Plaid</strong>. You sign in to your bank in Plaid's window. The app never sees or stores your bank username or password.</li>
+<li>Plaid handles your data under its own <a href="https://plaid.com/legal/#end-user-privacy-policy">End User Privacy Policy</a>.</li>
+<li>From Plaid the server receives the names, types and last digits of your accounts and, for each transaction, the shop or description, amount, date and kind of purchase. Balances can come with it.</li>
+<li>The app keeps the bank's name, the accounts' names and last digits, and the transactions of the accounts you choose, from the day you choose. It doesn't keep the balances.</li>
+<li>Everyone in your circle can see these accounts and transactions.</li>
+<li>The app only reads. It can't move money, pay or change anything at your bank.</li>
+<li>The key that Plaid gives us for reading is stored encrypted on the server and never sent to a phone.</li>
+<li>Bank data is used only to show your budget and accounts. It isn't sold or used for advertising.</li>
+</ul>
+
 <h2>Where data is kept</h2>
-<p>On the family members' iPhones and on a server run by the family, which also makes backups.</p>
+<p>On the iPhones of the people in your circle and on a private server run by the app's owner, which also makes backups.</p>
 
 <h2>Other services</h2>
 <ul>
 <li><strong>Google</strong> for signing in and, if linked, Google Calendar.</li>
-<li><strong>Google Gemini</strong>, only when someone asks for a spending review: a summary of the budget and recent transactions is sent to create it.</li>
+<li><strong>Google Gemini</strong>, only when someone asks for a spending review: a summary of the budget and recent transactions is sent to create it. That includes transactions that came from your bank.</li>
+<li><strong>Plaid</strong>, only if you connect a bank.</li>
 <li><strong>Expo</strong> delivers updates of the app.</li>
 </ul>
 
 <h2>Removing data</h2>
 <ul>
-<li>Switch a calendar off, or choose Unlink Google Calendar in the app: its events are removed from the family calendar. Copies in backups remain until those backups are replaced.</li>
+<li>Switch a calendar off, or choose Unlink Google Calendar in the app: its events are removed from the shared calendar. Copies in backups remain until those backups are replaced.</li>
 <li>You can also withdraw the app's access in <a href="https://myaccount.google.com/connections">your Google Account</a>. This stops new reading; events already shared stay until you remove them in the app.</li>
+<li>Choose Disconnect on the Banks page: the app asks Plaid to end its access and deletes its key, and no new purchases arrive. Purchases already in the app stay, because they are part of your budget.</li>
+<li>A purchase from your bank that you choose not to count leaves your totals, but stays visible in the list.</li>
+<li>You can also see and end connections at <a href="https://my.plaid.com/">my.plaid.com</a>.</li>
+<li>To have bank data removed completely, write to the contact below.</li>
 </ul>
 
 <h2>Contact</h2>
-<p>Use the support email address shown on Google's permission page when you link your account.</p>
+<p>Use the support email address shown on Google's permission page when you sign in or link your calendar.</p>
 <p><a href="index.html">Back to My Fin Control</a></p>
 </body>
 </html>
