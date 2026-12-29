@@ -4,3 +4,4 @@ h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
 h2 { font-size: 21px; margin: 32px 0 8px; }
 a { color: light-dark(#0b5cad, #7db8ff); }
 .quiet { color: light-dark(#5c5c62, #a5a5ad); }
+.logo { display: block; border-radius: 22.5%; margin-bottom: 20px; }
